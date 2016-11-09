@@ -30,7 +30,17 @@ tambien para que se comunique python con django instalamos
 pip install psycopg2 
 
 
-es recomendable agregar un directorio para guardar nuestras aplicaciones de django 
+es recomendable agregar un directorio para guardar nuestras aplicaciones de django, con el siguiente comando se crea un proyecto de django:
+django-admin startproject escuela
+
+Notablemente ya podremos observar que se creó una nueva carpeta dentro del directorio que alojaremos nuestras app django
+
+luego creamos la app de django:
+python manage.py startapp estudiantes
+
+
+
+
 
 
 
