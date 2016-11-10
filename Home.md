@@ -2,9 +2,7 @@
 
 ##La siguiente aplicación es un ejemplo como se debe realizar una aplicación en Django
 
-Para que haya mejor funcionamiento es mejor trabajar en linux.
-
-primero se instalan algunas librerias que nos serviran para utlizar django y python:
+Primero se instalan algunas librerías que nos servirán para utilizar django y python:
 
 ***
 ```
@@ -22,11 +20,11 @@ sudo pip install vitualenv
 ```
 ***
 
-procedemos a crear un entorno,primero creamos un directorio  instalando una versión específicamente
+Procedemos a crear un entorno,primero creamos un directorio  instalando una versión específicamente
 
 ***
 ```
-virtualen /home/katyta/entornos/academia
+virtualenv /home/katyta/misentornos/academia
 pip install django==1.8
 ```
 ***
