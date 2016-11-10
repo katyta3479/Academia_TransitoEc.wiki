@@ -24,14 +24,14 @@ Procedemos a crear un entorno,primero creamos un directorio  instalando una vers
 
 ***
 ```
-virtualenv /home/katyta/misentornos/academia
+virtualenv /home/katyta/misentornos/entorno1
 pip install django==1.8
 ```
 ***
 
-##Ojo: dentro de un entorno no se utiliza sudo, sino pip
+##Ojo: Dentro de un entorno no se utiliza sudo, sino pip.
 
-para activar el entorno utilizamos:
+Para activar el entorno utilizamos:
 
 ***
 ```source /home/katyta/misentornos/academia/bin/activate```
@@ -49,11 +49,10 @@ tambien para que se comunique python con django instalamos
 ```pip install psycopg2```
 ***
 
-
-es recomendable agregar un directorio para guardar nuestras aplicaciones de django, con el siguiente comando se crea un proyecto de django:
+Es recomendable agregar un directorio para guardar nuestras aplicaciones de django, con el siguiente comando se crea un proyecto de django:
 
 ***
-```django-admin startproject academia31-ejemplo```
+```django-admin startproject transito_ec```
 ***
 
 Notablemente ya podremos observar que se creó una nueva carpeta dentro del directorio que alojaremos nuestras app django
@@ -61,12 +60,43 @@ Notablemente ya podremos observar que se creó una nueva carpeta dentro del dire
 luego creamos la app de django:
 
 ***
-```python manage.py startapp personal```
+```python manage.py startapp autos```
 ***
 
+De nuevo se creará dentro de la carpeta transito_ec, una carpeta de nuestra aplicación llamada autos
 
+Ahí encontraremos un archivo con el nombre settings.py, donde tenemos que que poner el nombre de nuestra bd, usuario, etc.
 
+En el mismo archivo tenemos que agregar en la linea de INSTALLED_APPS nuestra aplicación para que pueda ejecutar
 
+En el archivo admin.py tambien se agregan las entidades de mi modelo
 
+Ahora volviendo al terminal entramos a la carpeta de Mis Djangos y abrimos la carpeta que está el proyecto transito_ec y ponemos el siguiente comando que sirve 
 
+***
+```python manage.py inspectdb > models.py```
+***
+
+Se creará un nuevo models.py y eso lo reemplazamos con el mismo archivo de la carpeta donde esa la app autos
+
+Se utiliza los siguientes comandos para migrar las entidades y relaciones de nuestro modelo
+
+***
+```
+python manage.py migrate
+python manage.py migrate
+```
+***
+
+Se procede a crear un usuario para poder ingresar a la app con el siguiente comando:
+
+***
+```python manage.py createsuperuser```
+***
+
+Y finalmente iniciamos la app
+
+***
+```python manage.py runserver```
+**
 
