@@ -31,18 +31,18 @@ pip install django==1.8
 ```
 ***
 
-##Ojo: detro de un entorno no se utiliza sudo, sino pip
+##Ojo: dentro de un entorno no se utiliza sudo, sino pip
 
 para activar el entorno utilizamos:
 
 ***
-```source /home/yekus/entornos/academia/bin/activate```
+```source /home/katyta/misentornos/academia/bin/activate```
 ***
 
 para activar el entorno utilizamos:
 
 ***
-```source /home/yekus/entornos/academia/bin/deactivate```
+```source /home/katyta/misentornos/academia/bin/deactivate```
 ***
 
 tambien para que se comunique python con django instalamos 
@@ -55,7 +55,7 @@ tambien para que se comunique python con django instalamos
 es recomendable agregar un directorio para guardar nuestras aplicaciones de django, con el siguiente comando se crea un proyecto de django:
 
 ***
-```django-admin startproject escuela```
+```django-admin startproject academia31-ejemplo```
 ***
 
 Notablemente ya podremos observar que se creó una nueva carpeta dentro del directorio que alojaremos nuestras app django
@@ -63,7 +63,7 @@ Notablemente ya podremos observar que se creó una nueva carpeta dentro del dire
 luego creamos la app de django:
 
 ***
-```python manage.py startapp estudiantes```
+```python manage.py startapp personal```
 ***
 
 
