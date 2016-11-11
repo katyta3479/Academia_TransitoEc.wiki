@@ -71,9 +71,11 @@ Ahí encontraremos un archivo con el nombre settings.py, donde tenemos que que p
 
 En el mismo archivo tenemos que agregar en la linea de INSTALLED_APPS nuestra aplicación para que pueda ejecutar
 
-![app](Academia_TransitoEc/Captura de pantalla de 2016-11-10 16:40:57.png)
+![app](https://github.com/katyta3479/Academia_TransitoEc/blob/90fad63944836770cdb5d26e03445768a01720fb/Captura%20de%20pantalla%20de%202016-11-10%2016:40:57.png?raw=true)
 
 En el archivo admin.py tambien se agregan las entidades de mi modelo
+
+![entidades](https://github.com/katyta3479/Academia_TransitoEc/blob/90fad63944836770cdb5d26e03445768a01720fb/Captura%20de%20pantalla%20de%202016-11-10%2016:53:58.png?raw=true)
 
 Ahora volviendo al terminal entramos a la carpeta de Mis Djangos y abrimos la carpeta que está el proyecto transito_ec y ponemos el siguiente comando que sirve 
 
