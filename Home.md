@@ -29,7 +29,9 @@ pip install django==1.8
 ```
 ***
 
-##Ojo: Dentro de un entorno no se utiliza sudo, sino pip.
+##
+***
+Ojo: Dentro de un entorno no se utiliza sudo, sino pip.
 
 Para activar el entorno utilizamos:
 
@@ -100,9 +102,12 @@ Se procede a crear un usuario para poder ingresar a la app con el siguiente coma
 ```python manage.py createsuperuser```
 ***
 
-Y finalmente iniciamos la app
+finalmente iniciamos la app
 
 ***
 ```python manage.py runserver```
 **
 
+Se muestra en el navegador lo siguiente
+
+![navegador](https://github.com/katyta3479/Academia_TransitoEc/blob/90fad63944836770cdb5d26e03445768a01720fb/Captura%20de%20pantalla%20de%202016-11-10%2016:53:58.png?raw=true)
