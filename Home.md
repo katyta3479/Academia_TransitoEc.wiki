@@ -67,7 +67,7 @@ De nuevo se creará dentro de la carpeta transito_ec, una carpeta de nuestra apl
 
 Ahí encontraremos un archivo con el nombre settings.py, donde tenemos que que poner el nombre de nuestra bd, usuario, etc.
 
-![settings.py](Academia_TransitoEc/Captura de pantalla de 2016-11-10 16:40:44.png)
+![setting.py](https://github.com/katyta3479/Academia_TransitoEc/blob/90fad63944836770cdb5d26e03445768a01720fb/Captura%20de%20pantalla%20de%202016-11-10%2016:40:44.png?raw=true)
 
 En el mismo archivo tenemos que agregar en la linea de INSTALLED_APPS nuestra aplicación para que pueda ejecutar
 
