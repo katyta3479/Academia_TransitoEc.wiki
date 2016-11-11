@@ -29,9 +29,7 @@ pip install django==1.8
 ```
 ***
 
-##
-***
-Ojo: Dentro de un entorno no se utiliza sudo, sino pip.
+## Ojo: Dentro de un entorno no se utiliza sudo, sino pip.
 
 Para activar el entorno utilizamos:
 
