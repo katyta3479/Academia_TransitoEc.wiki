@@ -43,7 +43,7 @@ para activar el entorno utilizamos:
 ```source /home/katyta/misentornos/academia/bin/deactivate```
 ***
 
-tambien para que se comunique python con django instalamos 
+También para que se comunique python con django instalamos 
 
 ***
 ```pip install psycopg2```
@@ -64,6 +64,8 @@ luego creamos la app de django:
 ***
 
 De nuevo se creará dentro de la carpeta transito_ec, una carpeta de nuestra aplicación llamada autos
+
+![autos](https://github.com/katyta3479/Academia_TransitoEc/blob/master/autos.png?raw=true)
 
 Ahí encontraremos un archivo con el nombre settings.py, donde tenemos que que poner el nombre de nuestra bd, usuario, etc.
 
@@ -108,4 +110,4 @@ finalmente iniciamos la app
 
 Se muestra en el navegador lo siguiente
 
-![navegador](https://github.com/katyta3479/Academia_TransitoEc/blob/90fad63944836770cdb5d26e03445768a01720fb/Captura%20de%20pantalla%20de%202016-11-10%2016:53:58.png?raw=true)
+![Admin](https://github.com/katyta3479/Academia_TransitoEc/blob/master/admin.png?raw=true)
