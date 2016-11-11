@@ -67,6 +67,7 @@ De nuevo se creará dentro de la carpeta transito_ec, una carpeta de nuestra apl
 
 Ahí encontraremos un archivo con el nombre settings.py, donde tenemos que que poner el nombre de nuestra bd, usuario, etc.
 
+![settings.py](Academia_TransitoEc/Captura de pantalla de 2016-11-10 16:40:44.png)
 En el mismo archivo tenemos que agregar en la linea de INSTALLED_APPS nuestra aplicación para que pueda ejecutar
 
 En el archivo admin.py tambien se agregan las entidades de mi modelo
