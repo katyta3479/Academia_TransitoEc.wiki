@@ -87,6 +87,8 @@ Ahora volviendo al terminal entramos a la carpeta de Mis Djangos y abrimos la ca
 
 Se creará un nuevo models.py y eso lo reemplazamos con el mismo archivo de la carpeta donde esa la app autos
 
+
+![models](https://github.com/katyta3479/Academia_TransitoEc/blob/master/models.png?raw=true)
 Se utiliza los siguientes comandos para migrar las entidades y relaciones de nuestro modelo
 
 ***
@@ -111,3 +113,5 @@ finalmente iniciamos la app
 Se muestra en el navegador lo siguiente
 
 ![Admin](https://github.com/katyta3479/Academia_TransitoEc/blob/master/admin.png?raw=true)
+
+![vehiculo](https://github.com/katyta3479/Academia_TransitoEc/blob/master/vehiculo.png?raw=true)
